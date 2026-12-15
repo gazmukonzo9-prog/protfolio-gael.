@@ -322,7 +322,38 @@ footer {
         padding: 20px;
     }
 
-}/*
+}//* SECTION MES PROJETS */
+
+#projets {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.liste-projets {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.carte-projet {
+    background-color: #1a1a1a;
+    border: 1px solid #D4AF37;
+    border-radius: 12px;
+    padding: 20px;
+    width: 280px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.carte-projet:hover {
+    transform: translateY(-8px);
+}
+
+.carte-projet h3 {
+    color: #D4AF37;
+}*
 To change this license header, choose License Headers in Project Properties.
 To change this template file, choose Tools | Templates
 and open the template in the editor.
