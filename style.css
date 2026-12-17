@@ -355,17 +355,7 @@ footer {
     color: #D4AF37;
 }/* BOUTON VOIR LE PROJET */
 
-.bouton-projet {
-    display: inline-block;
-    background-color: #D4AF37;
-    color: #000;
-    padding: 10px 20px;
-    margin-top: 15px;
-    border-radius: 25px;
-    text-decoration: none;
-    font-weight: bold;
-    transition: 0.3s;
-}
+
 
 .bouton-projet:hover {
     background-color: #fff;
@@ -377,6 +367,33 @@ footer {
     object-fit: cover;
     border-radius: 10px;
     margin-bottom: 15px;
+}/* Amélioration des cartes de projets */
+
+.carte-projet {
+    background: #1a1a1a;
+    border: 1px solid #D4AF37;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Effet au passage de la souris */
+
+.carte-projet:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(212, 175, 55, 0.3);
+}/* Style des boutons des projets */
+
+.bouton-projet {
+    display: inline-block;
+    background-color: #D4AF37;
+    color: #000;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
 }
 To change this license header, choose License Headers in Project Properties.
 To change this template file, choose Tools | Templates
